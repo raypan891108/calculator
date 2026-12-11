@@ -1,0 +1,7 @@
+calculator
+*.out
+*.exe
+*.o
+build/
+.DS_Store
+.vscode/
